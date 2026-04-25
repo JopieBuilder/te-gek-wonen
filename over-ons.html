@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Over Te Gek Wonen – woonwinkel in Arnhem-Noord (Alteveer). Betrouwbaar, persoonlijk en altijd met een glimlach. Leer ons kennen.">
+<title>Over ons – Te Gek Wonen Arnhem</title>
+<link rel="stylesheet" href="style.css">
+<style>
+/* STORY SECTION */
+.story{display:grid;grid-template-columns:1fr 1fr;gap:0;min-height:560px}
+.story-img{position:relative;overflow:hidden}
+.story-img img{width:100%;height:100%;object-fit:cover;min-height:480px}
+.story-img-overlay{position:absolute;inset:0;background:linear-gradient(to right,transparent 60%,var(--taupe-pale))}
+.story-text{background:var(--taupe-pale);padding:80px 5% 80px 6%;display:flex;flex-direction:column;justify-content:center}
+.story-text .section-sub{margin-bottom:20px}
+
+/* VALUES */
+.values{background:var(--warm-white);padding:80px 5%}
+.values-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:52px}
+.value-card{background:var(--cream);border:1px solid var(--taupe-light);border-radius:var(--radius);padding:32px}
+.value-icon{width:48px;height:48px;background:var(--pink-pale);border-radius:12px;display:flex;align-items:center;justify-content:center;margin-bottom:20px}
+.value-card h3{font-family:var(--font-display);font-size:20px;font-weight:600;margin-bottom:10px}
+.value-card p{font-size:14px;color:var(--mid);font-weight:300;line-height:1.8}
+
+/* STATS */
+.stats{background:var(--pink);padding:64px 5%;display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+.stat-item{text-align:center;color:#fff}
+.stat-num{font-family:var(--font-display);font-size:48px;font-weight:600;line-height:1;margin-bottom:6px}
+.stat-label{font-size:13px;color:rgba(255,255,255,0.75);font-weight:300}
+
+/* TEAM */
+.team{background:var(--taupe-pale);padding:80px 5%}
+.team-photo-wrap{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:48px}
+.team-photo{border-radius:20px;overflow:hidden;aspect-ratio:4/3}
+.team-photo img{width:100%;height:100%;object-fit:cover}
+.team-quote-side{display:flex;flex-direction:column;justify-content:center;gap:20px}
+.team-quote{background:var(--warm-white);border:1px solid var(--taupe-light);border-radius:var(--radius);padding:24px 28px}
+.team-quote p{font-style:italic;font-size:15px;color:var(--mid);line-height:1.8;font-weight:300;margin-bottom:14px}
+.team-quote-author{display:flex;align-items:center;gap:10px}
+.team-quote-avatar{width:34px;height:34px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:500;color:#fff}
+.team-quote-name{font-size:13px;font-weight:500;color:var(--charcoal)}
+.team-quote-sub{font-size:11px;color:var(--muted)}
+
+/* REVIEWS FULL */
+.all-reviews{background:var(--warm-white);padding:80px 5%}
+.all-reviews-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:40px}
+
+@media(max-width:768px){
+  .story{grid-template-columns:1fr}
+  .story-img img{min-height:280px}
+  .story-img-overlay{display:none}
+  .story-text{padding:50px 4%}
+  .values-grid{grid-template-columns:1fr}
+  .stats{grid-template-columns:1fr 1fr;gap:16px}
+  .team-photo-wrap{grid-template-columns:1fr}
+  .all-reviews-grid{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+<div id="nav-placeholder"></div>
+
+<!-- PAGE HERO -->
+<div class="page-hero">
+  <p class="breadcrumb"><a href="index.html">Home</a> / Over ons</p>
+  <p class="section-label">Wie zijn wij</p>
+  <h1 class="section-title">Over Te Gek Wonen</h1>
+  <p class="section-sub" style="max-width:560px">Gevestigd in de wijk Alteveer in Arnhem-Noord. Betrouwbaar, persoonlijk en altijd met een glimlach. Kom gerust eens langs — de koffie staat klaar!</p>
+</div>
+
+<!-- STORY -->
+<section class="story" style="padding:0">
+  <div class="story-img">
+    <img src="img_winkel.jpg" alt="Te Gek Wonen winkel Beethovenlaan Arnhem">
+    <div class="story-img-overlay"></div>
+  </div>
+  <div class="story-text">
+    <p class="section-label">Ons verhaal</p>
+    <h2 class="section-title">Meer dan een <em>woonwinkel</em></h2>
+    <p class="section-sub">Te Gek Wonen is al jarenlang het vertrouwde adres voor woonaccessoires, gordijnen en vloeren in Arnhem-Noord. Wat ons onderscheidt? Wij kennen onze klanten bij naam.</p>
+    <p class="section-sub">Van het inmeten van gordijnen tot het leggen van een complete nieuwe vloer — wij doen het met passie en precisie. Wij komen bij u thuis, geven eerlijk advies en zorgen dat u tevreden bent.</p>
+    <p class="section-sub" style="margin-bottom:32px">En tussendoor is er altijd tijd voor een goed gesprek en een bakje koffie.</p>
+    <a href="contact.html" class="btn-primary">Kom langs →</a>
+  </div>
+</section>
+
+<!-- VALUES -->
+<section class="values">
+  <div style="text-align:center;max-width:560px;margin:0 auto">
+    <p class="section-label">Waar wij voor staan</p>
+    <h2 class="section-title">Onze <em>waarden</em></h2>
+    <p class="section-sub">Dit zijn de principes waar wij elke dag op bouwen.</p>
+  </div>
+  <div class="values-grid">
+    <div class="value-card">
+      <div class="value-icon">
+        <svg width="22" height="22" fill="none" viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z" stroke="#E8006F" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </div>
+      <h3>Persoonlijk & warm</h3>
+      <p>Wij nemen de tijd voor elke klant. U wordt altijd met een glimlach ontvangen en zorgvuldig geholpen — nooit gehaast, altijd aandacht.</p>
+    </div>
+    <div class="value-card">
+      <div class="value-icon">
+        <svg width="22" height="22" fill="none" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" stroke="#E8006F" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </div>
+      <h3>Kwaliteit & vakmanschap</h3>
+      <p>Wij werken alleen met kwalitatieve producten en installeren alles vakkundig. Uw tevredenheid is onze maatstaf — niets minder.</p>
+    </div>
+    <div class="value-card">
+      <div class="value-icon">
+        <svg width="22" height="22" fill="none" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" stroke="#E8006F" stroke-width="1.8"/><polyline points="12,6 12,12 16,14" stroke="#E8006F" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </div>
+      <h3>Eerlijk & betrouwbaar</h3>
+      <p>Heldere prijzen, geen verborgen kosten. Wij zeggen wat we doen en doen wat we zeggen. Al jarenlang het vertrouwde adres in Arnhem-Noord.</p>
+    </div>
+  </div>
+</section>
+
+<!-- STATS -->
+<div class="stats">
+  <div class="stat-item"><div class="stat-num">15+</div><div class="stat-label">jaar in Arnhem-Noord</div></div>
+  <div class="stat-item"><div class="stat-num">4.9</div><div class="stat-label">gemiddelde Google-score</div></div>
+  <div class="stat-item"><div class="stat-num">35+</div><div class="stat-label">tevreden Google-reviews</div></div>
+  <div class="stat-item"><div class="stat-num">100%</div><div class="stat-label">persoonlijk advies</div></div>
+</div>
+
+<!-- SFEER & TEAM -->
+<section class="team">
+  <p class="section-label">De winkel</p>
+  <h2 class="section-title">Een gezellige <em>plek</em> in Alteveer</h2>
+  <div class="team-photo-wrap">
+    <div class="team-photo">
+      <img src="img_winkel.jpg" alt="Interieur Te Gek Wonen">
+    </div>
+    <div class="team-quote-side">
+      <div class="team-quote">
+        <p>"Jullie zijn de liefste en de leukste! En altijd tijd voor je, ook als het druk is. Blij met jullie als pakketpunt én voor de leuke hebbedingetjes!"</p>
+        <div class="team-quote-author">
+          <div class="team-quote-avatar" style="background:var(--sage)">AH</div>
+          <div><div class="team-quote-name">Anja Hofs</div><div class="team-quote-sub">Vaste klant · 17 uur geleden</div></div>
+        </div>
+      </div>
+      <div class="team-quote">
+        <p>"Heerlijke winkel en pakketservice. Altijd vriendelijk en behulpzaam. Blij dat ze al zó lang in onze wijk hun vestiging hebben! De dames werken keihard!"</p>
+        <div class="team-quote-author">
+          <div class="team-quote-avatar" style="background:var(--pink)">NK</div>
+          <div><div class="team-quote-name">Nicolette Kruit</div><div class="team-quote-sub">Vaste klant · 22 uur geleden</div></div>
+        </div>
+      </div>
+      <div class="team-quote">
+        <p>"Ontzettend fijne pakketservice, die ook met je meedenken. Erg fijn in deze tijd!"</p>
+        <div class="team-quote-author">
+          <div class="team-quote-avatar" style="background:var(--taupe)">LV</div>
+          <div><div class="team-quote-name">Lotte Viergever</div><div class="team-quote-sub">Klant · 10 maanden geleden</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<div style="background:var(--taupe-pale);padding:72px 5%;text-align:center;border-top:1px solid var(--taupe-light)">
+  <p class="section-label">Maak kennis</p>
+  <h2 class="section-title" style="margin-bottom:14px">Loop gerust <em>binnen</em></h2>
+  <p class="section-sub" style="max-width:480px;margin:0 auto 36px">Wij zijn te vinden aan de Beethovenlaan 64–66 in Arnhem-Noord. Gratis parkeren voor de deur. De koffie staat klaar!</p>
+  <div style="display:flex;gap:14px;justify-content:center;flex-wrap:wrap">
+    <a href="contact.html" class="btn-primary">Bekijk openingstijden →</a>
+    <a href="diensten.html" class="btn-outline">Bekijk onze diensten</a>
+  </div>
+</div>
+
+<div id="footer-placeholder"></div>
+<script src="nav.js"></script>
+</body>
+</html>
