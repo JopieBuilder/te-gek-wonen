@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Te Gek Wonen – woonwinkel in Arnhem-Noord. Gordijnen op maat, vloeren leggen, meubels en vloerkleden. Persoonlijk advies en inmeten aan huis. DHL & DPD pakketpunt.">
+<meta name="keywords" content="woonwinkel Arnhem, gordijnen Arnhem, vloeren Arnhem, meubels Arnhem, pakketpunt Arnhem-Noord, Te Gek Wonen">
+<title>Te Gek Wonen – Woonwinkel Arnhem-Noord</title>
+<link rel="stylesheet" href="style.css">
+<style>
+/* ── HERO ── */
+.hero{display:grid;grid-template-columns:1fr 1fr;min-height:calc(100vh - 70px);max-height:780px}
+.hero-left{background:var(--taupe-pale);padding:80px 6% 80px 5%;display:flex;flex-direction:column;justify-content:center}
+.hero-badge{display:inline-flex;align-items:center;gap:8px;background:var(--pink-pale);color:var(--pink);border:1px solid var(--pink-light);font-size:12px;font-weight:500;padding:6px 14px;border-radius:40px;margin-bottom:28px;width:fit-content}
+.hero-badge::before{content:'';width:7px;height:7px;background:var(--pink);border-radius:50%}
+.hero h1{font-family:var(--font-display);font-size:clamp(34px,3.8vw,54px);line-height:1.15;color:var(--charcoal);margin-bottom:22px;font-weight:400}
+.hero h1 em{font-style:italic;color:var(--pink)}
+.hero-sub{font-size:17px;color:var(--mid);margin-bottom:38px;font-weight:300;line-height:1.8;max-width:440px}
+.hero-actions{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:48px}
+.hero-social-proof{display:flex;align-items:center;gap:14px;padding-top:28px;border-top:1px solid var(--taupe-light)}
+.hero-stars{color:#F0A500;font-size:15px;letter-spacing:1px}
+.hero-proof-text{font-size:13px;color:var(--mid)}
+.hero-proof-text strong{color:var(--charcoal);font-weight:500}
+.hero-right{position:relative;overflow:hidden}
+.hero-right img{width:100%;height:100%;object-fit:cover;object-position:center}
+.hero-overlay{position:absolute;inset:0;background:linear-gradient(135deg,rgba(232,0,111,0.08) 0%,transparent 60%)}
+.hero-tag{position:absolute;bottom:28px;left:28px;background:var(--warm-white);border-radius:12px;padding:14px 20px;box-shadow:0 4px 24px rgba(0,0,0,0.12);display:flex;align-items:center;gap:12px}
+.hero-tag-icon{width:38px;height:38px;background:var(--pink-pale);border-radius:8px;display:flex;align-items:center;justify-content:center}
+.hero-tag-text p:first-child{font-size:13px;font-weight:500;color:var(--charcoal)}
+.hero-tag-text p:last-child{font-size:11px;color:var(--muted)}
+
+/* ── USP STRIP ── */
+.usp-strip{background:var(--charcoal);padding:0 5%;display:grid;grid-template-columns:repeat(4,1fr)}
+.usp-item{display:flex;align-items:center;gap:14px;padding:26px 0;border-right:1px solid rgba(255,255,255,0.07)}
+.usp-item:last-child{border-right:none}
+.usp-item:not(:first-child){padding-left:28px}
+.usp-icon{width:38px;height:38px;background:rgba(232,0,111,0.2);border-radius:9px;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.usp-text p:first-child{font-size:13px;font-weight:500;color:#fff}
+.usp-text p:last-child{font-size:11px;color:rgba(255,255,255,0.45);margin-top:1px}
+
+/* ── DIENSTEN INTRO ── */
+.diensten-intro{background:var(--warm-white)}
+.diensten-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.dienst-card{background:var(--cream);border:1px solid var(--taupe-light);border-radius:var(--radius);overflow:hidden;text-decoration:none;color:inherit;transition:transform 0.25s,box-shadow 0.25s;display:block}
+.dienst-card:hover{transform:translateY(-6px);box-shadow:0 20px 56px rgba(0,0,0,0.1)}
+.dienst-img{height:220px;position:relative;overflow:hidden}
+.dienst-img img{width:100%;height:100%;object-fit:cover;transition:transform 0.4s}
+.dienst-card:hover .dienst-img img{transform:scale(1.04)}
+.dienst-img-overlay{position:absolute;inset:0;background:linear-gradient(to bottom,transparent 50%,rgba(44,44,42,0.35))}
+.dienst-tag{position:absolute;top:14px;left:14px;background:var(--pink);color:#fff;font-size:10px;font-weight:500;letter-spacing:1px;text-transform:uppercase;padding:4px 12px;border-radius:40px}
+.dienst-body{padding:24px}
+.dienst-body h3{font-family:var(--font-display);font-size:22px;font-weight:600;margin-bottom:10px;color:var(--charcoal)}
+.dienst-body p{font-size:14px;color:var(--mid);line-height:1.75;font-weight:300;margin-bottom:16px}
+.dienst-link{font-size:13px;font-weight:500;color:var(--pink);display:flex;align-items:center;gap:6px}
+
+/* ── OVER ONS TEASER ── */
+.about-teaser{background:var(--taupe-pale);display:grid;grid-template-columns:1fr 1fr;gap:0}
+.about-img-side{position:relative;min-height:480px;overflow:hidden}
+.about-img-side img{width:100%;height:100%;object-fit:cover}
+.about-img-side-overlay{position:absolute;inset:0;background:linear-gradient(to right,rgba(247,243,238,0.15),rgba(44,44,42,0.1))}
+.about-text-side{padding:80px 6% 80px 5%;display:flex;flex-direction:column;justify-content:center}
+.about-quote-block{background:var(--warm-white);border-left:3px solid var(--pink);padding:20px 24px;border-radius:0 12px 12px 0;margin:28px 0;font-style:italic;color:var(--mid);font-size:15px;line-height:1.75}
+.about-chips{display:flex;flex-wrap:wrap;gap:10px;margin:24px 0 32px}
+.chip{background:var(--sage-pale);border:1px solid var(--sage-light);color:var(--sage);font-size:12px;font-weight:500;padding:6px 14px;border-radius:40px}
+
+/* ── REVIEWS TEASER ── */
+.reviews-teaser{background:var(--warm-white)}
+.reviews-header{display:flex;justify-content:space-between;align-items:flex-end;margin-bottom:40px;flex-wrap:wrap;gap:16px}
+.rating-badge{display:flex;align-items:center;gap:16px;background:var(--taupe-pale);border:1px solid var(--taupe-light);border-radius:12px;padding:18px 24px}
+.rating-score{font-family:var(--font-display);font-size:42px;font-weight:600;color:var(--pink);line-height:1}
+.rating-stars{color:#F0A500;font-size:16px;letter-spacing:2px}
+.rating-label{font-size:12px;color:var(--muted);margin-top:3px}
+.reviews-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+
+/* ── CTA BANNER ── */
+.cta-banner{background:var(--pink);padding:72px 5%;text-align:center;position:relative;overflow:hidden}
+.cta-banner::before{content:'';position:absolute;top:-40px;right:-60px;width:300px;height:300px;border-radius:50%;background:rgba(255,255,255,0.06)}
+.cta-banner::after{content:'';position:absolute;bottom:-60px;left:-40px;width:200px;height:200px;border-radius:50%;background:rgba(255,255,255,0.05)}
+.cta-banner h2{font-family:var(--font-display);font-size:clamp(28px,3vw,40px);color:#fff;font-weight:400;margin-bottom:14px;position:relative}
+.cta-banner p{font-size:16px;color:rgba(255,255,255,0.8);margin-bottom:32px;font-weight:300;position:relative}
+.cta-banner-actions{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;position:relative}
+
+/* ── MOBILE ── */
+@media(max-width:768px){
+  .hero{grid-template-columns:1fr;max-height:none}
+  .hero-right{height:260px}
+  .hero-left{padding:50px 4% 40px}
+  .usp-strip{grid-template-columns:1fr 1fr;gap:0}
+  .usp-item{border-right:none;border-bottom:1px solid rgba(255,255,255,0.07);padding:18px 0}
+  .usp-item:not(:first-child){padding-left:0}
+  .usp-item:nth-child(odd){padding-right:16px;border-right:1px solid rgba(255,255,255,0.07)}
+  .diensten-grid{grid-template-columns:1fr}
+  .about-teaser{grid-template-columns:1fr}
+  .about-img-side{min-height:280px}
+  .about-text-side{padding:50px 4%}
+  .reviews-header{flex-direction:column;align-items:flex-start}
+  .reviews-grid{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+<div id="nav-placeholder"></div>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-left">
+    <div class="hero-badge fade-up">Woonwinkel Arnhem-Noord</div>
+    <h1 class="fade-up delay-1">Jouw huis, <em>precies</em> zoals jij het droomt</h1>
+    <p class="hero-sub fade-up delay-2">Van gordijnen op maat en prachtige vloeren tot sfeervolle meubels — wij helpen u jouw interieur te maken. Persoonlijk advies en inmeten aan huis inbegrepen.</p>
+    <div class="hero-actions fade-up delay-3">
+      <a href="contact.html" class="btn-primary">Maak een afspraak →</a>
+      <a href="diensten.html" class="btn-outline">Bekijk ons aanbod</a>
+    </div>
+    <div class="hero-social-proof fade-up delay-4">
+      <div class="hero-stars">★★★★★</div>
+      <div class="hero-proof-text"><strong>4.9 / 5</strong> · Meer dan 35 Google-reviews van tevreden klanten</div>
+    </div>
+  </div>
+  <div class="hero-right">
+    <img src="img_winkel.jpg" alt="Te Gek Wonen winkel Arnhem-Noord">
+    <div class="hero-overlay"></div>
+    <div class="hero-tag">
+      <div class="hero-tag-icon">
+        <svg width="18" height="18" fill="none" viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2V9z" stroke="#E8006F" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><polyline points="9,22 9,12 15,12 15,22" stroke="#E8006F" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </div>
+      <div class="hero-tag-text">
+        <p>Inmeten aan huis</p>
+        <p>Gratis & vrijblijvend</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- USP STRIP -->
+<div class="usp-strip">
+  <div class="usp-item">
+    <div class="usp-icon">
+      <svg width="18" height="18" fill="none" viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2V9z" stroke="#E8006F" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </div>
+    <div class="usp-text"><p>Inmeten aan huis</p><p>Wij komen bij u langs</p></div>
+  </div>
+  <div class="usp-item">
+    <div class="usp-icon">
+      <svg width="18" height="18" fill="none" viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z" stroke="#E8006F" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </div>
+    <div class="usp-text"><p>Persoonlijk advies</p><p>Altijd met een glimlach</p></div>
+  </div>
+  <div class="usp-item">
+    <div class="usp-icon">
+      <svg width="18" height="18" fill="none" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" stroke="#E8006F" stroke-width="1.8"/><polyline points="12,6 12,12 16,14" stroke="#E8006F" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </div>
+    <div class="usp-text"><p>Snelle levering</p><p>Vakkundige installatie</p></div>
+  </div>
+  <div class="usp-item">
+    <div class="usp-icon">
+      <svg width="18" height="18" fill="none" viewBox="0 0 24 24"><rect x="1" y="3" width="15" height="13" rx="2" stroke="#E8006F" stroke-width="1.8"/><path d="M16 8h4l3 3v5h-7V8z" stroke="#E8006F" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="5.5" cy="18.5" r="2.5" stroke="#E8006F" stroke-width="1.8"/><circle cx="18.5" cy="18.5" r="2.5" stroke="#E8006F" stroke-width="1.8"/></svg>
+    </div>
+    <div class="usp-text"><p>DHL & DPD pakketpunt</p><p>Versturen & ontvangen</p></div>
+  </div>
+</div>
+
+<!-- DIENSTEN -->
+<section class="diensten-intro">
+  <div class="section-header">
+    <p class="section-label">Wat wij doen</p>
+    <h2 class="section-title">Alles voor een <em>mooi</em> interieur</h2>
+    <p class="section-sub">Van raamdecoratie tot een gloednieuwe vloer — wij ontzorgen u volledig. Kwaliteit die u ziet én voelt.</p>
+  </div>
+  <div class="diensten-grid">
+    <a href="diensten.html#gordijnen" class="dienst-card">
+      <div class="dienst-img">
+        <img src="img_interieur.jpg" alt="Gordijnen op maat Arnhem">
+        <div class="dienst-img-overlay"></div>
+        <span class="dienst-tag">Raambekleding</span>
+      </div>
+      <div class="dienst-body">
+        <h3>Gordijnen op maat</h3>
+        <p>Advies, inmeten en ophangen — alles inclusief. Uw ramen krijgen exact de bekleding die past bij uw stijl.</p>
+        <span class="dienst-link">Meer info →</span>
+      </div>
+    </a>
+    <a href="diensten.html#vloeren" class="dienst-card">
+      <div class="dienst-img">
+        <img src="img_winkel.jpg" alt="Vloeren leggen Arnhem" style="object-position:center 60%">
+        <div class="dienst-img-overlay"></div>
+        <span class="dienst-tag">Vloerinstallatie</span>
+      </div>
+      <div class="dienst-body">
+        <h3>Vloeren leveren & leggen</h3>
+        <p>Van visgraat tot pvc — wij leveren en leggen uw nieuwe vloer vakkundig en voor een vaste eerlijke prijs.</p>
+        <span class="dienst-link">Meer info →</span>
+      </div>
+    </a>
+    <a href="diensten.html#meubels" class="dienst-card">
+      <div class="dienst-img">
+        <img src="img_interieur.jpg" alt="Meubels en vloerkleden Arnhem" style="object-position:60% center">
+        <div class="dienst-img-overlay"></div>
+        <span class="dienst-tag">Woonaccessoires</span>
+      </div>
+      <div class="dienst-body">
+        <h3>Meubels & vloerkleden</h3>
+        <p>Sfeervolle accessoires en prachtige vloerkleden die uw woonkamer compleet maken. Kom gerust kijken!</p>
+        <span class="dienst-link">Meer info →</span>
+      </div>
+    </a>
+  </div>
+</section>
+
+<!-- OVER ONS TEASER -->
+<section class="about-teaser" style="padding:0">
+  <div class="about-img-side">
+    <img src="img_winkel.jpg" alt="Te Gek Wonen winkel Arnhem">
+    <div class="about-img-side-overlay"></div>
+  </div>
+  <div class="about-text-side">
+    <p class="section-label">Over ons</p>
+    <h2 class="section-title">Hartelijk welkom in <em>Alteveer</em></h2>
+    <p class="section-sub">Onze gezellige winkel staat in de wijk Alteveer in Arnhem-Noord. U kunt rekenen op vertrouwde service en kwaliteit — en de koffie staat altijd klaar!</p>
+    <blockquote class="about-quote-block">"Altijd vrolijk als ik binnenkom. Steeds met een grap en een grol." — Ellen, vaste klant</blockquote>
+    <div class="about-chips">
+      <span class="chip">Gratis inmeten aan huis</span>
+      <span class="chip">DHL & DPD pakketpunt</span>
+      <span class="chip">Arnhem-Noord</span>
+      <span class="chip">Koffie klaar!</span>
+    </div>
+    <a href="over-ons.html" class="btn-primary">Lees meer over ons →</a>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section class="reviews-teaser">
+  <div class="reviews-header">
+    <div>
+      <p class="section-label">Ervaringen</p>
+      <h2 class="section-title">Wat onze klanten zeggen</h2>
+    </div>
+    <div class="rating-badge">
+      <div class="rating-score">4.9</div>
+      <div>
+        <div class="rating-stars">★★★★★</div>
+        <div class="rating-label">35+ Google-reviews</div>
+      </div>
+    </div>
+  </div>
+  <div class="reviews-grid">
+    <div class="review-card">
+      <div class="review-stars">★★★★★</div>
+      <p class="review-text">"Vriendelijke en behulpzame dames, die je met een glimlach helpen. Zowel bij de pakketten als in de woonwinkel met leuke accessoires en gordijnen."</p>
+      <div class="review-author">
+        <div class="review-avatar" style="background:var(--sage)">BB</div>
+        <div><div class="review-name">Barbara Beijer</div><div class="review-date">2 maanden geleden</div></div>
+      </div>
+    </div>
+    <div class="review-card">
+      <div class="review-stars">★★★★★</div>
+      <p class="review-text">"Voor een redelijke prijs is onze visgraatvloer geleverd en gelegd. Perfect resultaat! Super service en altijd met een lach geholpen. Absolute aanrader!"</p>
+      <div class="review-author">
+        <div class="review-avatar" style="background:var(--pink)">AF</div>
+        <div><div class="review-name">Anne-Ellen & René</div><div class="review-date">een dag geleden</div></div>
+      </div>
+    </div>
+    <div class="review-card">
+      <div class="review-stars">★★★★★</div>
+      <p class="review-text">"Deze dames zijn altijd een feestje om bij langs te komen. Of het voor woondecoratie is of een pakket — ze zijn altijd even vriendelijk en professioneel."</p>
+      <div class="review-author">
+        <div class="review-avatar" style="background:var(--taupe)">KD</div>
+        <div><div class="review-name">Kim Driessen</div><div class="review-date">2 jaar geleden</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA BANNER -->
+<div class="cta-banner">
+  <h2>Klaar voor een nieuw interieur?</h2>
+  <p>Maak een afspraak voor gratis inmeten aan huis, of kom gewoon binnenlopen. Wij helpen u graag!</p>
+  <div class="cta-banner-actions">
+    <a href="contact.html" class="btn-white">Plan een afspraak →</a>
+    <a href="tel:0263824772" class="btn-white" style="background:transparent;color:#fff;border:2px solid rgba(255,255,255,0.5)">026 – 382 47 72</a>
+  </div>
+</div>
+
+<div id="footer-placeholder"></div>
+<script src="nav.js"></script>
+</body>
+</html>
