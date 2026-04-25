@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Onze diensten: gordijnen op maat, vloeren leggen en meubels in Arnhem. Te Gek Wonen helpt u met professioneel interieuradvies en inmeten aan huis.">
+<title>Diensten – Te Gek Wonen Arnhem</title>
+<link rel="stylesheet" href="style.css">
+<style>
+.dienst-section{padding:80px 5%}
+.dienst-section:nth-child(odd){background:var(--warm-white)}
+.dienst-section:nth-child(even){background:var(--taupe-pale)}
+.dienst-layout{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center}
+.dienst-layout.reverse{direction:rtl}
+.dienst-layout.reverse > *{direction:ltr}
+.dienst-photo{border-radius:20px;overflow:hidden;aspect-ratio:4/3}
+.dienst-photo img{width:100%;height:100%;object-fit:cover;transition:transform 0.5s}
+.dienst-photo:hover img{transform:scale(1.04)}
+.dienst-content .section-sub{margin-bottom:28px}
+.dienst-features{list-style:none;margin:24px 0 32px;display:flex;flex-direction:column;gap:12px}
+.dienst-features li{display:flex;align-items:flex-start;gap:12px;font-size:15px;color:var(--mid);font-weight:300}
+.dienst-features li::before{content:'';width:20px;height:20px;background:var(--pink-pale);border:1px solid var(--pink-light);border-radius:50%;display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:2px;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='10' viewBox='0 0 24 24' fill='none' stroke='%23E8006F' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='20 6 9 17 4 12'%3E%3C/polyline%3E%3C/svg%3E");background-repeat:no-repeat;background-position:center;background-size:10px}
+.price-tag{display:inline-flex;align-items:center;gap:8px;background:var(--sage-pale);border:1px solid var(--sage-light);color:var(--sage);font-size:13px;font-weight:500;padding:8px 16px;border-radius:40px;margin-bottom:20px}
+
+/* INTRO BANNER */
+.diensten-intro-banner{background:var(--pink);padding:28px 5%;display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.diensten-intro-banner p{color:rgba(255,255,255,0.9);font-size:15px;font-weight:300}
+.diensten-intro-banner strong{color:#fff;font-weight:500}
+
+@media(max-width:768px){
+  .dienst-layout{grid-template-columns:1fr;gap:36px}
+  .dienst-layout.reverse{direction:ltr}
+  .dienst-section{padding:56px 4%}
+}
+</style>
+</head>
+<body>
+<div id="nav-placeholder"></div>
+
+<!-- PAGE HERO -->
+<div class="page-hero">
+  <p class="breadcrumb"><a href="index.html">Home</a> / Diensten</p>
+  <p class="section-label">Wat wij voor u doen</p>
+  <h1 class="section-title">Onze diensten</h1>
+  <p class="section-sub" style="max-width:600px">Van gordijnen op maat tot een complete nieuwe vloer — wij helpen u bij elk onderdeel van uw interieur. Persoonlijk advies en inmeten aan huis zijn altijd inbegrepen.</p>
+</div>
+
+<!-- INTRO STRIP -->
+<div class="diensten-intro-banner">
+  <p><strong>Gratis inmeten aan huis</strong> — wij komen bij u langs voor vrijblijvend advies en inmeten.</p>
+  <a href="contact.html" class="btn-white" style="flex-shrink:0">Plan een afspraak →</a>
+</div>
+
+<!-- GORDIJNEN -->
+<section class="dienst-section" id="gordijnen">
+  <div class="dienst-layout">
+    <div class="dienst-photo">
+      <img src="img_interieur.jpg" alt="Gordijnen op maat Arnhem">
+    </div>
+    <div class="dienst-content">
+      <p class="section-label">Raambekleding</p>
+      <h2 class="section-title">Gordijnen op <em>maat</em></h2>
+      <span class="price-tag">Inclusief inmeten & ophangen</span>
+      <p class="section-sub">Wij adviseren u over stijl, stof en kleur, meten uw ramen precies in en hangen de gordijnen vakkundig op. Zo bent u verzekerd van een perfect resultaat dat past bij uw interieur.</p>
+      <ul class="dienst-features">
+        <li>Uitgebreid adviesgesprek over stijl en kleur</li>
+        <li>Inmeten aan huis — gratis en vrijblijvend</li>
+        <li>Ruim assortiment stoffen en afwerkingen</li>
+        <li>Professioneel ophangen door eigen medewerkers</li>
+        <li>Raamdecoratie, vitrages en verduisteringsgordijnen</li>
+      </ul>
+      <a href="contact.html" class="btn-primary">Afspraak voor inmeten →</a>
+    </div>
+  </div>
+</section>
+
+<!-- VLOEREN -->
+<section class="dienst-section" id="vloeren">
+  <div class="dienst-layout reverse">
+    <div class="dienst-photo">
+      <img src="img_winkel.jpg" alt="Vloeren leggen Arnhem" style="object-position:center 70%">
+    </div>
+    <div class="dienst-content">
+      <p class="section-label">Vloerinstallatie</p>
+      <h2 class="section-title">Vloeren leveren <em>&amp; leggen</em></h2>
+      <span class="price-tag">Vaste eerlijke prijs, geen verrassingen</span>
+      <p class="section-sub">Van visgraat tot pvc, van tapijt tot laminaat — wij leveren en leggen uw nieuwe vloer vakkundig en netjes. Inclusief inmeten en gratis advies aan huis.</p>
+      <ul class="dienst-features">
+        <li>Pvc, laminaat, tapijt en vloerkleden</li>
+        <li>Visgraatpatroon en andere legpatronen mogelijk</li>
+        <li>Inmeten aan huis voor een nauwkeurige offerte</li>
+        <li>Levering én leggen door ervaren vakmannen</li>
+        <li>Inclusief opruimen en afvoeren van oud materiaal</li>
+      </ul>
+      <a href="contact.html" class="btn-primary">Vraag een offerte aan →</a>
+    </div>
+  </div>
+</section>
+
+<!-- MEUBELS -->
+<section class="dienst-section" id="meubels">
+  <div class="dienst-layout">
+    <div class="dienst-photo">
+      <img src="img_interieur.jpg" alt="Meubels en vloerkleden woonwinkel Arnhem" style="object-position:30% center">
+    </div>
+    <div class="dienst-content">
+      <p class="section-label">Woonaccessoires</p>
+      <h2 class="section-title">Meubels &amp; <em>vloerkleden</em></h2>
+      <span class="price-tag">Ruim assortiment in de winkel</span>
+      <p class="section-sub">In onze sfeervolle woonwinkel vindt u een breed assortiment accessoires, vloerkleden en kleine meubels. Kom gerust binnenlopen voor inspiratie — de koffie staat klaar!</p>
+      <ul class="dienst-features">
+        <li>Vloerkleden in alle maten en stijlen</li>
+        <li>Sfeervolle woonaccessoires en kadoartikelen</li>
+        <li>Persoonlijk stijladvies in de winkel</li>
+        <li>Regelmatig wisselend assortiment</li>
+        <li>Gratis parkeren voor de deur</li>
+      </ul>
+      <a href="contact.html" class="btn-primary">Kom langs →</a>
+    </div>
+  </div>
+</section>
+
+<!-- WERKWIJZE -->
+<section style="background:var(--warm-white);padding:80px 5%">
+  <div style="text-align:center;max-width:600px;margin:0 auto 56px">
+    <p class="section-label">Hoe werkt het</p>
+    <h2 class="section-title">Van wens naar <em>werkelijkheid</em></h2>
+    <p class="section-sub">In vier eenvoudige stappen zorgen wij voor een perfect resultaat in uw huis.</p>
+  </div>
+  <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:28px;max-width:900px;margin:0 auto">
+    <div style="text-align:center;padding:28px 20px;background:var(--cream);border:1px solid var(--taupe-light);border-radius:var(--radius)">
+      <div style="width:52px;height:52px;background:var(--pink-pale);border-radius:50%;display:flex;align-items:center;justify-content:center;margin:0 auto 16px;font-family:var(--font-display);font-size:22px;font-weight:600;color:var(--pink)">1</div>
+      <h3 style="font-family:var(--font-display);font-size:17px;font-weight:600;margin-bottom:8px">Contact</h3>
+      <p style="font-size:13px;color:var(--mid);font-weight:300;line-height:1.7">Bel ons of stuur een berichtje voor een vrijblijvend gesprek.</p>
+    </div>
+    <div style="text-align:center;padding:28px 20px;background:var(--cream);border:1px solid var(--taupe-light);border-radius:var(--radius)">
+      <div style="width:52px;height:52px;background:var(--pink-pale);border-radius:50%;display:flex;align-items:center;justify-content:center;margin:0 auto 16px;font-family:var(--font-display);font-size:22px;font-weight:600;color:var(--pink)">2</div>
+      <h3 style="font-family:var(--font-display);font-size:17px;font-weight:600;margin-bottom:8px">Inmeten</h3>
+      <p style="font-size:13px;color:var(--mid);font-weight:300;line-height:1.7">Wij komen bij u thuis inmeten en geven persoonlijk advies.</p>
+    </div>
+    <div style="text-align:center;padding:28px 20px;background:var(--cream);border:1px solid var(--taupe-light);border-radius:var(--radius)">
+      <div style="width:52px;height:52px;background:var(--pink-pale);border-radius:50%;display:flex;align-items:center;justify-content:center;margin:0 auto 16px;font-family:var(--font-display);font-size:22px;font-weight:600;color:var(--pink)">3</div>
+      <h3 style="font-family:var(--font-display);font-size:17px;font-weight:600;margin-bottom:8px">Offerte</h3>
+      <p style="font-size:13px;color:var(--mid);font-weight:300;line-height:1.7">U ontvangt een heldere offerte zonder verborgen kosten.</p>
+    </div>
+    <div style="text-align:center;padding:28px 20px;background:var(--cream);border:1px solid var(--taupe-light);border-radius:var(--radius)">
+      <div style="width:52px;height:52px;background:var(--pink-pale);border-radius:50%;display:flex;align-items:center;justify-content:center;margin:0 auto 16px;font-family:var(--font-display);font-size:22px;font-weight:600;color:var(--pink)">4</div>
+      <h3 style="font-family:var(--font-display);font-size:17px;font-weight:600;margin-bottom:8px">Installatie</h3>
+      <p style="font-size:13px;color:var(--mid);font-weight:300;line-height:1.7">Wij leveren en installeren alles netjes en vakkundig.</p>
+    </div>
+  </div>
+  <div style="text-align:center;margin-top:44px">
+    <a href="contact.html" class="btn-primary">Start nu met een afspraak →</a>
+  </div>
+</section>
+
+<div id="footer-placeholder"></div>
+<script src="nav.js"></script>
+</body>
+</html>
